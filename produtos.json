@@ -44,7 +44,7 @@
   "nome": "Lâmpada RGB com caixa de som Bluetooth",
   "img": "img/p006.jpg",
   "link": "https://s.shopee.com.br/qlY5ORzAu",
-  "post": "",
+  "post": "c02",
   "cat": "quarto masculino"
  },
  {
@@ -52,7 +52,7 @@
   "nome": "Arandela LED meia-lua preta",
   "img": "img/p007.jpg",
   "link": "https://s.shopee.com.br/9pgMnwSRIR",
-  "post": "",
+  "post": "c02",
   "cat": "quarto masculino"
  },
  {
@@ -60,7 +60,39 @@
   "nome": "Jogo de lençol preto geométrico",
   "img": "img/p008.jpg",
   "link": "https://s.shopee.com.br/5fqnqIZVic",
-  "post": "",
+  "post": "c02",
   "cat": "quarto masculino"
+ },
+ {
+  "n": 9,
+  "nome": "Estante nicho organizador 6 prateleiras",
+  "img": "img/p009.jpg",
+  "link": "https://s.shopee.com.br/40ibVypLPO",
+  "post": "c03",
+  "cat": "quarto"
+ },
+ {
+  "n": 10,
+  "nome": "Torre de prateleira de canto",
+  "img": "img/p010.jpg",
+  "link": "https://s.shopee.com.br/4B21iKDt6P",
+  "post": "c03",
+  "cat": "quarto"
+ },
+ {
+  "n": 11,
+  "nome": "Cabideiro suspenso com nicho",
+  "img": "img/p011.jpg",
+  "link": "https://s.shopee.com.br/3LSuioPneo",
+  "post": "c03",
+  "cat": "quarto"
+ },
+ {
+  "n": 12,
+  "nome": "Espelho corpo inteiro com moldura",
+  "img": "img/p012.jpg",
+  "link": "https://s.shopee.com.br/4fyIJDvGs7",
+  "post": "c03",
+  "cat": "quarto"
  }
 ]
